@@ -1,0 +1,98 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.heroCard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.5rem 1.6rem;
+  border-radius: 28px;
+  background: linear-gradient(180deg, rgba(4, 19, 36, 0.96), rgba(7, 27, 50, 0.88));
+  color: #f8fafc;
+  box-shadow: 0 28px 90px -40px rgba(8, 47, 73, 0.9);
+}
+
+.heroCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.kicker {
+  margin: 0;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #7dd3fc;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(1.9rem, 5vw, 3.35rem);
+  line-height: 1;
+  color: #fff;
+}
+
+.subtitle {
+  margin: 0;
+  max-width: 46rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: rgba(248, 250, 252, 0.82);
+}
+
+.statsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.statBox {
+  min-width: 9.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+  padding: 0.9rem 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(125, 211, 252, 0.24);
+}
+
+.statValue {
+  font-size: 1.4rem;
+  color: #ffffff;
+}
+
+.statLabel {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(248, 250, 252, 0.66);
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+@media (max-width: 960px) {
+  .cardGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 1rem;
+  }
+
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+}
